@@ -1,0 +1,10 @@
+# База данных
+*.db
+bot_orders.db
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+
+# Окружение (если используете файлы .env)
+.env
