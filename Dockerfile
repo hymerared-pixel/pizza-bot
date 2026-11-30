@@ -2,7 +2,6 @@ FROM python:3.10-slim
 
 WORKDIR /app
 
-COPY bot.py .
-COPY sqlite_storage.py .
+COPY . .
 
 CMD ["python", "bot.py"]

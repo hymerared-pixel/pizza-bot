@@ -1,7 +1,7 @@
 import os
 import json
 import urllib.request
-from storage import SQLiteStorage
+from sqlite_storage import SQLiteStorage
 
 TOKEN = os.getenv('TELEGRAM_TOKEN')
 BASE_URL = os.getenv('TELEGRAM_BASE_URL', 'https://api.telegram.org')
